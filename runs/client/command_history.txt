@@ -1,0 +1,13 @@
+/summon examplemod:russian_soldier
+/summon examplemod:salior_moon
+/summon examplemod:russian_soldier
+/summon examplemod:salior_moon
+/summon examplemod:chinese_railroad_builder
+/locate structure minecraft:village_desert
+/tp @s -5088 ~ 6080
+/summon examplemod:chinese_railroad_builder
+/time set day
+/summon examplemod:chinese_railroad_builder
+/summon examplemod:iranian_solider
+/summon examplemod:korean_librarian
+/summon globalsynergy:chinese_railroad_builder
