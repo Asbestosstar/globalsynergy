@@ -1,0 +1,42 @@
+{
+    "type": "neoforge:add_spawns",
+    "biomes": "#c:is_overworld",
+    "spawners": [
+        {
+            "type": "globalsynergy:salior_moon",
+            "weight": 100,
+            "minCount": 1,
+            "maxCount": 1
+        },
+        {
+            "type": "globalsynergy:russian_soldier",
+            "weight": 50,
+            "minCount": 10,
+            "maxCount": 30
+        },
+        {
+            "type": "globalsynergy:iranian_soldier",
+            "weight": 50,
+            "minCount": 10,
+            "maxCount": 30
+        },
+        {
+            "type": "globalsynergy:mexican_chef",
+            "weight": 10,
+            "minCount": 5,
+            "maxCount": 15
+        },
+        {
+            "type": "globalsynergy:korean_librarian",
+            "weight": 5,
+            "minCount": 5,
+            "maxCount": 10
+        },
+        {
+            "type": "globalsynergy:chinese_railroad_builder",
+            "weight": 20,
+            "minCount": 5,
+            "maxCount": 15
+        }
+    ]
+}

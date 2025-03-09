@@ -60,7 +60,7 @@ public class GlobalSynergy
     
     
     public static final DeferredHolder<EntityType<?>, EntityType<AntiNazi>> IRANIAN_SOLDIER = register(
-            "iranian_solider", EntityType.Builder.of(AntiNazi::new, MobCategory.MISC).sized(1F, 2F).clientTrackingRange(10)
+            "iranian_soldier", EntityType.Builder.of(AntiNazi::new, MobCategory.MISC).sized(1F, 2F).clientTrackingRange(10)
         );
     
     public static final DeferredHolder<EntityType<?>, EntityType<Chef>> MEXICAN_CHEF = register(
