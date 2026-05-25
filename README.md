@@ -1,4 +1,3 @@
-
 Installation information
 =======
 
@@ -25,3 +24,13 @@ Additional Resources:
 ==========
 Community Documentation: https://docs.neoforged.net/  
 NeoForged Discord: https://discord.neoforged.net/
+
+
+
+
+## Repositorio trasladado a GitHub
+
+Debido al cierre de Pagure.io, tal como se discute aquí: https://discussion.fedoraproject.org/t/decommissioning-of-pagure-io-anticipated-by-flock-2026/181997, este proyecto ha sido trasladado de Pagure a GitHub:
+
+- Antiguo: https://pagure.io/globalsynergy
+- Nuevo: https://github.com/Asbestosstar/globalsynergy
